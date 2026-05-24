@@ -36,6 +36,6 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/caseyzandbergen/rate-limiter"
+    "url": "https://github.com/czandbergen-a11y/rate-limiter"
   }
 }
